@@ -4,7 +4,7 @@ ruby ">= 3.2"
 
 gem "rails", "~> 8.1.3"
 gem "propshaft"
-gem "pg", "~> 1.1"
+gem "pg", "~> 1.7"
 gem "puma", ">= 8.0.3"
 gem "importmap-rails"
 gem "turbo-rails"
@@ -20,7 +20,7 @@ gem "solid_cable"
 gem "bootsnap", require: false
 gem "kamal", require: false
 gem "thruster", require: false
-gem "image_processing", "~> 2.2"
+gem "image_processing", "~> 2.3"
 
 # Authentication
 gem "devise", "~> 5.0"
